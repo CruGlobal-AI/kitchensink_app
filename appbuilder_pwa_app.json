@@ -73,7 +73,8 @@
             "625aae63-bb74-45da-a7b6-bbdcec5185f5",
             "31f0f6cf-ebfa-4d2f-9ddc-fb344deceaa8",
             "277a325a-17c9-4a5f-a14a-6644b0b82ef8",
-            "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a01"
+            "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a01",
+            "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b01"
           ],
           "processIDs": []
         },
@@ -6081,6 +6082,168 @@
           {
             "language_code": "en",
             "label": "Menu Child.mobile-menu"
+          }
+        ],
+        "viewIDs": [],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b01",
+      "name": "Detail Test",
+      "type": "mobile-page",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b01",
+        "type": "mobile-page",
+        "key": "mobile-page",
+        "icon": "file",
+        "name": "Detail Test",
+        "settings": {
+          "height": 0,
+          "hideTitle": 0,
+          "hideTabs": 0
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Detail Test"
+          }
+        ],
+        "viewIDs": [
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b11"
+        ],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": true,
+        "route": "Detail_Test",
+        "myAppID": "c355634c-42ca-4317-a086-3aeb4f750d8b",
+        "menuType": "menu",
+        "defaultPage": 0,
+        "pageIDs": [
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b02"
+        ]
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b02",
+      "name": "Detail View",
+      "type": "mobile-page",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b02",
+        "type": "mobile-page",
+        "key": "mobile-page",
+        "icon": "file",
+        "name": "Detail View",
+        "settings": {
+          "height": 0,
+          "hideTitle": 0,
+          "hideTabs": 0
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Detail View"
+          }
+        ],
+        "viewIDs": [
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b12"
+        ],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false,
+        "route": "Detail_View",
+        "myAppID": "c355634c-42ca-4317-a086-3aeb4f750d8b",
+        "menuType": "menu",
+        "defaultPage": 0,
+        "pageIDs": []
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b11",
+      "name": "Detail Test.mobile-list",
+      "type": "mobile-list",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b11",
+        "type": "mobile-list",
+        "key": "mobile-list",
+        "icon": "list-ul",
+        "settings": {
+          "height": 0,
+          "name": "Detail Test.mobile-list",
+          "dataviewID": "95c601ab-53c7-42f8-8c51-681d6a3c7541",
+          "field": "06a93149-590d-4e4f-9463-5ff43a689fd1",
+          "hideTitle": 0,
+          "linkPageAdd": "",
+          "linkPageDetail": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b02"
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Detail Test.mobile-list"
+          }
+        ],
+        "viewIDs": [],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b12",
+      "name": "Detail View.mobile-detail",
+      "type": "mobile-view",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1b12",
+        "type": "mobile-view",
+        "key": "mobile-detail",
+        "icon": "file-text-o",
+        "settings": {
+          "height": 0,
+          "name": "Detail View.mobile-detail",
+          "dataviewID": "95c601ab-53c7-42f8-8c51-681d6a3c7541",
+          "showLabel": 1,
+          "emptyText": "Pick a row first.",
+          "fields": [
+            {
+              "fieldID": "06a93149-590d-4e4f-9463-5ff43a689fd1",
+              "style": "title"
+            },
+            {
+              "fieldID": "d3fc05dc-80a9-45bc-a44c-202c4b1afe61",
+              "style": "normal"
+            },
+            {
+              "fieldID": "1c3f7b7a-97c1-4602-b966-97d1e15c207d",
+              "style": "normal"
+            },
+            {
+              "fieldID": "1c3f7b7a-97c1-4602-b966-97d1e15c207d",
+              "style": "total"
+            }
+          ]
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Detail View.mobile-detail"
           }
         ],
         "viewIDs": [],
