@@ -35,6 +35,7 @@ const ProcessTestCases = [
 const pwaTestCases = [
    require("./test_cases/pwa_form.js"),
    require("./test_cases/pwa_grid.js"),
+   require("./test_cases/pwa_menu.js"),
 ];
 
 // Don't stop tests on uncaught errors
