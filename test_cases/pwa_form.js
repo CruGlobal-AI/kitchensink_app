@@ -46,9 +46,9 @@ export default () => {
             .first()
             .click()
          // edit
-         cy.get('.page-content')
-            .contains("edit_form")
-            .should("be.visible")
+         // "edit_form" is the page title. Older class_core also put it in the
+         // generated item label inside .page-content; newer shows "label".
+         cy.contains(".title-large-text", "edit_form").should("be.visible")
          cy.get(".item-input-wrap").should("be.visible").first().type("test_edit");
          // cy.get(".item-label").should("be.visible").contains("edit_form").parent().clear().type("test_edit");
          cy.get('.button')
