@@ -1,3 +1,7 @@
+// add_form's textbox has no label of its own. Older class_core shows the
+// generated "add_form.mobile-form.label"; newer shows the field label "label".
+const ADD_FORM_LABEL = /^(add_form\.mobile-form\.label|label)$/;
+
 export default () => {
    describe("Text", () => {
       it("Exists", () => {
@@ -25,7 +29,7 @@ export default () => {
             .should("be.visible")
             .first()
             .click()
-         cy.get(".item-label").should("be.visible").contains("add_form").parent().type("test_add");
+         cy.get(".item-label").should("be.visible").contains(ADD_FORM_LABEL).parent().type("test_add");
          cy.get('.button')
             .contains("Save")
             .first()

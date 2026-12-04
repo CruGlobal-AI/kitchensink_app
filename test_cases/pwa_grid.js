@@ -1,3 +1,7 @@
+// add_form's textbox has no label of its own. Older class_core shows the
+// generated "add_form.mobile-form.label"; newer shows the field label "label".
+const ADD_FORM_LABEL = /^(add_form\.mobile-form\.label|label)$/;
+
 const APP_URL = "/mobile/app/admin/c355634c-42ca-4317-a086-3aeb4f750d8b";
 
 // Console errors that mean the grid widget was not built:
@@ -49,7 +53,7 @@ export default () => {
          cy.get(".item-input").should("be.visible").first().click();
          cy.get(".item-label")
             .should("be.visible")
-            .contains("add_form")
+            .contains(ADD_FORM_LABEL)
             .parent()
             .type("test_grid_row");
          cy.get(".button").contains("Save").first().click();
