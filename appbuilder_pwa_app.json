@@ -72,7 +72,8 @@
             "3ac22d73-8758-453e-b668-c55fbe89520b",
             "625aae63-bb74-45da-a7b6-bbdcec5185f5",
             "31f0f6cf-ebfa-4d2f-9ddc-fb344deceaa8",
-            "277a325a-17c9-4a5f-a14a-6644b0b82ef8"
+            "277a325a-17c9-4a5f-a14a-6644b0b82ef8",
+            "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a01"
           ],
           "processIDs": []
         },
@@ -5802,6 +5803,295 @@
       },
       "createdAt": "2026-11-27T03:38:58.000Z",
       "updatedAt": "2026-11-27T03:38:58.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a01",
+      "name": "Menu Test",
+      "type": "mobile-page",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a01",
+        "type": "mobile-page",
+        "key": "mobile-page",
+        "icon": "file",
+        "name": "Menu Test",
+        "settings": {
+          "height": 0,
+          "hideTitle": 0,
+          "hideTabs": 0
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Menu Test"
+          }
+        ],
+        "viewIDs": [
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a11",
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a12"
+        ],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": true,
+        "route": "Menu_Test",
+        "myAppID": "c355634c-42ca-4317-a086-3aeb4f750d8b",
+        "menuType": "menu",
+        "defaultPage": 0,
+        "pageIDs": [
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a02",
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a03"
+        ]
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a02",
+      "name": "Menu Rule",
+      "type": "mobile-page",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a02",
+        "type": "mobile-page",
+        "key": "mobile-page",
+        "icon": "file",
+        "name": "Menu Rule",
+        "settings": {
+          "height": 0,
+          "hideTitle": 0,
+          "hideTabs": 0
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Menu Rule"
+          }
+        ],
+        "viewIDs": [
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a13"
+        ],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false,
+        "route": "Menu_Rule",
+        "myAppID": "c355634c-42ca-4317-a086-3aeb4f750d8b",
+        "menuType": "menu",
+        "defaultPage": 0,
+        "pageIDs": []
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a03",
+      "name": "Menu Child",
+      "type": "mobile-page",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a03",
+        "type": "mobile-page",
+        "key": "mobile-page",
+        "icon": "file",
+        "name": "Menu Child",
+        "settings": {
+          "height": 0,
+          "hideTitle": 0,
+          "hideTabs": 0
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Menu Child"
+          }
+        ],
+        "viewIDs": [
+          "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a14"
+        ],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false,
+        "route": "Menu_Child",
+        "myAppID": "c355634c-42ca-4317-a086-3aeb4f750d8b",
+        "menuType": "menu",
+        "defaultPage": 0,
+        "pageIDs": []
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a11",
+      "name": "Menu Test.mobile-list",
+      "type": "mobile-list",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a11",
+        "type": "mobile-list",
+        "key": "mobile-list",
+        "icon": "list-ul",
+        "settings": {
+          "height": 0,
+          "name": "Menu Test.mobile-list",
+          "dataviewID": "95c601ab-53c7-42f8-8c51-681d6a3c7541",
+          "field": "06a93149-590d-4e4f-9463-5ff43a689fd1",
+          "hideTitle": 0,
+          "linkPageAdd": "",
+          "linkPageDetail": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a02"
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Menu Test.mobile-list"
+          }
+        ],
+        "viewIDs": [],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a12",
+      "name": "Menu Test.mobile-menu",
+      "type": "mobile-view",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a12",
+        "type": "mobile-view",
+        "key": "mobile-menu",
+        "icon": "th-large",
+        "settings": {
+          "height": 0,
+          "name": "Menu Test.mobile-menu",
+          "orientation": "x",
+          "buttons": [
+            {
+              "id": "open",
+              "label": "Open Child",
+              "action": "page",
+              "pageID": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a03",
+              "color": "green",
+              "icon": "",
+              "useRule": false
+            }
+          ]
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Menu Test.mobile-menu"
+          }
+        ],
+        "viewIDs": [],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a13",
+      "name": "Menu Rule.mobile-menu",
+      "type": "mobile-view",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a13",
+        "type": "mobile-view",
+        "key": "mobile-menu",
+        "icon": "th-large",
+        "settings": {
+          "height": 0,
+          "name": "Menu Rule.mobile-menu",
+          "orientation": "x",
+          "buttons": [
+            {
+              "id": "back",
+              "label": "Back",
+              "action": "back",
+              "pageID": "",
+              "color": "",
+              "icon": "",
+              "useRule": false
+            },
+            {
+              "id": "edit",
+              "label": "Rule Edit",
+              "action": "page",
+              "pageID": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a03",
+              "color": "orange",
+              "icon": "",
+              "useRule": true
+            }
+          ],
+          "dataviewID": "95c601ab-53c7-42f8-8c51-681d6a3c7541",
+          "ruleField": "d3fc05dc-80a9-45bc-a44c-202c4b1afe61",
+          "ruleValues": [
+            "created"
+          ]
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Menu Rule.mobile-menu"
+          }
+        ],
+        "viewIDs": [],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a14",
+      "name": "Menu Child.mobile-menu",
+      "type": "mobile-view",
+      "json": {
+        "id": "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a14",
+        "type": "mobile-view",
+        "key": "mobile-menu",
+        "icon": "th-large",
+        "settings": {
+          "height": 0,
+          "name": "Menu Child.mobile-menu",
+          "orientation": "x",
+          "buttons": [
+            {
+              "id": "back",
+              "label": "Back",
+              "action": "back",
+              "pageID": "",
+              "color": "",
+              "icon": "",
+              "useRule": false
+            }
+          ]
+        },
+        "translations": [
+          {
+            "language_code": "en",
+            "label": "Menu Child.mobile-menu"
+          }
+        ],
+        "viewIDs": [],
+        "position": {
+          "dx": 1,
+          "dy": 1
+        },
+        "isRoot": false
+      },
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
     }
   ],
   "files": {
