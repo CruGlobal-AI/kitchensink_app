@@ -5,7 +5,7 @@ const ADD_FORM_LABEL = /^(add_form\.mobile-form\.label|label)$/;
 export default () => {
    describe("Text", () => {
       it("Exists", () => {
-         cy.visit("/mobile/app/admin/c355634c-42ca-4317-a086-3aeb4f750d8b?route=First_Page");
+         cy.visit("/admin/mobile/kitchen-pwa?route=First_Page");
          cy.get("#app").should("exist");
          // Select the Text tab
          cy.get('.page-content')
@@ -13,7 +13,7 @@ export default () => {
             .should("be.visible");
       });
       it("insert_item", () => {
-         cy.visit("/mobile/app/admin/c355634c-42ca-4317-a086-3aeb4f750d8b?route=item_list");
+         cy.visit("/admin/mobile/kitchen-pwa?route=item_list");
          cy.get("#app").should("exist");
          cy.wait(100)
          // Select the add button

@@ -2,7 +2,8 @@
 // generated "add_form.mobile-form.label"; newer shows the field label "label".
 const ADD_FORM_LABEL = /^(add_form\.mobile-form\.label|label)$/;
 
-const APP_URL = "/mobile/app/admin/c355634c-42ca-4317-a086-3aeb4f750d8b";
+// the kitchen_pwa App, by its pretty URL: /{tenant}/mobile/{slug of App name}
+const APP_URL = "/admin/mobile/kitchen-pwa";
 
 // Console errors that mean the grid widget was not built:
 //   "!! View[grid] not yet defined. Have an ABView instead:"

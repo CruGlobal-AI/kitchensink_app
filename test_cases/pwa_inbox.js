@@ -1,5 +1,5 @@
-// the kitchen_pwa App
-const APP_URL = "/mobile/app/admin/c355634c-42ca-4317-a086-3aeb4f750d8b";
+// the kitchen_pwa App, by its pretty URL: /{tenant}/mobile/{slug of App name}
+const APP_URL = "/admin/mobile/kitchen-pwa";
 
 // add_pwa_inbox.sql adds 2 pending forms for the "test-kcs" process, which
 // lives in the desktop "kitchen-sink" app.
