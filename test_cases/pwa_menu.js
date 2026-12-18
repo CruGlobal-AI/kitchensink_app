@@ -1,4 +1,5 @@
-const APP_URL = "/mobile/app/admin/c355634c-42ca-4317-a086-3aeb4f750d8b";
+// the kitchen_pwa App, by its pretty URL: /{tenant}/mobile/{slug of App name}
+const APP_URL = "/admin/mobile/kitchen-pwa";
 
 // view ids from appbuilder_pwa_app.json
 const MENU_TEST = "6f1d6a3e-2b0c-4c51-9a77-0d7e1f6b1a12";
